@@ -1,0 +1,21 @@
+## Requirements
+
+[electron-packager](https://www.npmjs.com/package/electron-packager)
+
+The windows ffmpeg static binaries from [Zeranoe](http://ffmpeg.zeranoe.com/builds/)
+
+## Building
+
+```
+electron-packager ./ "Node Music Player" --all --out=/tmp --version=0.36.1 --overwrite --ignore=dbs
+```
+
+You'll then need to place the `ffmpeg.exe` and `ffprobe.exe` binaries within the `resources` folders of the windows build folders.
+These binaries are platform specific, so you'll want to place the 32bit `ffmpeg.exe`/`ffprobe.exe` binaries within the `ia32` build, and likewise the 64bit binaries within the `x64`
+
+This step isn't needed for the Mac and Linux binaries as ffmpeg ships by default on these systems. 
+
+## Release
+
+Zip the generated folders and ship them :+1: 
+
