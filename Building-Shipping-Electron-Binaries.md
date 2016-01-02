@@ -7,7 +7,7 @@ The windows ffmpeg static binaries from [Zeranoe](http://ffmpeg.zeranoe.com/buil
 ## Building
 
 ```
-electron-packager ./ "Node Music Player" --all --out=/tmp --version=0.36.1 --overwrite --ignore=dbs
+electron-packager ./ "Node Music Player" --all --out=/tmp --version=0.36.1 --overwrite --ignore="dbs|bower_components"
 ```
 
 You'll then need to place the `ffmpeg.exe` and `ffprobe.exe` binaries within the `resources` folders of the windows build folders.
