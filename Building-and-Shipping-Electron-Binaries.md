@@ -16,6 +16,15 @@ These binaries are platform specific, so you'll want to place the 32bit `ffmpeg.
 
 This step isn't needed for the Mac and Linux binaries as ffmpeg ships by default on these systems. 
 
+#### Small note on zip
+
+I found that fileroller on Linux seems to generate the smallest zip files, however the closest I have come to with the zip command is as follows:
+
+```
+# recurse into subdirectories, keep symlinks (don't copy full files), highest compression level
+ zip -ry9 Dest.zip  InputFolder
+```
+
 ## Release
 
 Zip the generated folders and ship them :+1: 
