@@ -4,8 +4,8 @@
 
 And XCF file if you want to make changes:
 
-https://copy.com/WQQrlELWMTjQzBGS
-(just select download, no need to sign up)
+https://mega.nz/#!4YsXFJCL!MGb_Hg9FYzR7yxgZOoZ-wyEE8JxaLilDGcPVnTK6OSM
+(just select download through browser, no need to sign up)
 
 I used the headphone icon (in the form of a generated font) from https://github.com/Keyamoon/IcoMoon-Free
 
@@ -17,4 +17,4 @@ Same as above, with added text in the [Wisdom Script font by James T Edmondson](
 
 Once again, XCF file if you would like to make changes:
 
-https://copy.com/OCuchGEdiJIOXSEK
+https://mega.nz/#!8JVgCJTb!HG8KeBT0DlxN0x6Z41j5hiV3P2VL10n2dUo-mpgEb7k
