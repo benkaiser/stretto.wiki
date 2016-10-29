@@ -2,9 +2,13 @@
 
 ![icon](https://cloud.githubusercontent.com/assets/608054/10728680/09ad3730-7c38-11e5-8fce-2908db77086f.png)
 
+
+![icon-circle](https://cloud.githubusercontent.com/assets/608054/19827896/c39e52e8-9dfa-11e6-91ab-f65cd3847f91.png)
+
 And XCF file if you want to make changes:
 
-https://mega.nz/#!4YsXFJCL!MGb_Hg9FYzR7yxgZOoZ-wyEE8JxaLilDGcPVnTK6OSM
+https://mega.nz/#!4YsXFJCL!MGb_Hg9FYzR7yxgZOoZ-wyEE8JxaLilDGcPVnTK6OSM (square)
+https://mega.nz/#!xcNgiazA!6jYsRu0VDSJo1amUuE5-alJTn_18eFNcwswlMGWJUAQ (circle)
 (just select download through browser, no need to sign up)
 
 I used the headphone icon (in the form of a generated font) from https://github.com/Keyamoon/IcoMoon-Free
